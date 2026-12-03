@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nome do Projeto | TCC</title>
+  <title>Q-Vision | TCC</title>
 
   <!-- Fonte -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,24 +16,20 @@
 
   <!-- ===== CABEÇALHO / MENU ===== -->
   <header class="navbar">
-    <a href="#inicio" class="logo">
+    <a href="index.html" class="logo">
       <span class="logo-icone"></span>
-      <span class="logo-texto">NOME DO PROJETO</span>
+      <span class="logo-texto">Q-<span>VISION</span></span>
     </a>
 
-    <form class="busca" action="#" onsubmit="return false;">
-      <input type="text" placeholder="Pesquisar...">
-      <button type="submit" aria-label="Pesquisar">&#9906;</button>
-    </form>
-
-    <nav class="menu">
-      <a href="#sobre">SOBRE</a>
-      <a href="#objetivos">OBJETIVOS</a>
-      <a href="#equipe">EQUIPE</a>
-      <a href="#contato">CONTATO</a>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">INÍCIO</a>
+      <a href="demanda.html">DEMANDA</a>
+      <a href="solucao.html">SOLUÇÃO</a>
+      <a href="beneficios.html">BENEFÍCIOS</a>
+      <a href="index.html#equipe">EQUIPE</a>
     </nav>
 
-    <a href="#contato" class="btn-contorno">ENTRAR</a>
+    <a href="Pitch.html" class="btn-contorno">PITCH</a>
   </header>
 
   <main>
@@ -43,87 +39,232 @@
       <div class="brilho brilho-2"></div>
 
       <div class="hero-conteudo">
-        <h1>BEM-VINDO</h1>
+        <p class="eyebrow">TCC · Desafio Stellantis</p>
+        <h1>Q-<span>VISION</span></h1>
+        <p class="hero-slogan">
+          O robô verifica. A IA classifica. <span>O operador confirma.</span>
+        </p>
         <p>
-          Descreva aqui, em uma ou duas frases, o que é o projeto do TCC,
-          qual problema ele resolve e para quem ele foi pensado.
+          Um sistema para registrar anomalias de qualidade na linha de produção:
+          um braço robótico com câmera inspeciona o veículo, a inteligência artificial
+          classifica cada defeito em um tipo padronizado e o operador só confirma um checklist.
         </p>
         <a href="#sobre" class="btn-principal">SAIBA MAIS</a>
+      </div>
+    </section>
+
+    <!-- ===== EXPLORE O PROJETO (links para as outras páginas) ===== -->
+    <section id="explorar" class="secao secao-escura">
+      <h2 class="titulo-secao">EXPLORE O <span>PROJETO</span></h2>
+
+      <div class="explorar">
+        <a href="demanda.html" class="explorar-card">
+          <span class="card-numero">01</span>
+          <h3>Demanda</h3>
+          <p>O desafio da Stellantis: padronizar o registro de anomalias de qualidade.</p>
+          <span class="explorar-link">Ver página →</span>
+        </a>
+        <a href="solucao.html" class="explorar-card">
+          <span class="card-numero">02</span>
+          <h3>Solução</h3>
+          <p>Como o Q-Vision escaneia, classifica e valida cada defeito.</p>
+          <span class="explorar-link">Ver página →</span>
+        </a>
+        <a href="beneficios.html" class="explorar-card">
+          <span class="card-numero">03</span>
+          <h3>Benefícios</h3>
+          <p>Produtividade, padronização, menos erros e gestão orientada por dados.</p>
+          <span class="explorar-link">Ver página →</span>
+        </a>
+        <a href="Pitch.html" class="explorar-card">
+          <span class="card-numero">04</span>
+          <h3>Pitch</h3>
+          <p>Assista à apresentação em vídeo da nossa solução.</p>
+          <span class="explorar-link">Ver página →</span>
+        </a>
       </div>
     </section>
 
     <!-- ===== SOBRE ===== -->
     <section id="sobre" class="secao">
       <h2 class="titulo-secao">SOBRE O <span>PROJETO</span></h2>
-      <p class="texto-secao">
-        Aqui vai a apresentação do Trabalho de Conclusão de Curso: o contexto,
-        a motivação da equipe e a solução proposta. Troque este texto pelo
-        resumo do TCC.
-      </p>
-    </section>
 
-    <!-- ===== OBJETIVOS ===== -->
-    <section id="objetivos" class="secao secao-escura">
-      <h2 class="titulo-secao">NOSSOS <span>OBJETIVOS</span></h2>
+      <div class="numeros">
+        <div class="numero">
+          <span class="numero-rotulo">Polo Automotivo Stellantis · Goiana (PE)</span>
+          <strong>280 mil</strong>
+          <p>veículos por ano de capacidade instalada. Cada registro fora do padrão se repete nessa escala.</p>
+          <small>Fonte: Stellantis, divulgado pela imprensa (2025)</small>
+        </div>
+        <div class="numero">
+          <span class="numero-rotulo">O custo do dado ruim</span>
+          <strong>US$ 12,9 mi</strong>
+          <p>por ano: custo médio da má qualidade de dados nas empresas.</p>
+          <small>Fonte: Gartner (2020)</small>
+        </div>
+      </div>
 
       <div class="cards">
         <div class="card">
-          <span class="card-numero">01</span>
-          <h3>Objetivo 1</h3>
-          <p>Descreva o primeiro objetivo específico do projeto.</p>
+          <span class="card-rotulo rotulo-vermelho">O problema</span>
+          <h3>O dado de qualidade já nasce bagunçado</h3>
+          <p>
+            Cada inspetor descreve o mesmo defeito do seu jeito: "pintura descascando",
+            "defeito na porta", "falha no acabamento". Para o sistema, são três problemas diferentes.
+          </p>
+          <p class="card-fluxo">Texto livre → nomes diferentes → indicadores errados → causa raiz atrasada</p>
         </div>
         <div class="card">
-          <span class="card-numero">02</span>
-          <h3>Objetivo 2</h3>
-          <p>Descreva o segundo objetivo específico do projeto.</p>
+          <span class="card-rotulo">O insight</span>
+          <h3>E se o inspetor não precisasse digitar nada?</h3>
+          <p>
+            Ele está na linha, de luva, com pressa e no barulho. Pedir que pare e escreva
+            uma boa descrição faz parte do problema.
+          </p>
         </div>
         <div class="card">
-          <span class="card-numero">03</span>
-          <h3>Objetivo 3</h3>
-          <p>Descreva o terceiro objetivo específico do projeto.</p>
+          <span class="card-rotulo rotulo-branco">Antes → Depois</span>
+          <h3>Menos digitação, mais padrão</h3>
+          <p><strong class="txt-vermelho">Antes:</strong> para, pega o tablet, digita do seu jeito, campos vazios.</p>
+          <p><strong class="txt-laranja">Depois:</strong> o robô escaneia, a IA encaixa cada achado num tipo pré-definido e o operador só confirma um checklist.</p>
         </div>
       </div>
     </section>
 
+    <!-- ===== SOLUÇÃO ===== -->
+    <section id="solucao" class="secao secao-escura">
+      <h2 class="titulo-secao">COMO <span>FUNCIONA</span></h2>
+      <p class="texto-secao">Braço robótico com câmera + inteligência artificial + checklist do operador.</p>
+
+      <div class="passos">
+        <div class="passo">
+          <span class="card-numero">01</span>
+          <h3>Lote chega</h3>
+          <p>O robô lê o VIN e puxa modelo, cor e estação do banco de carros.</p>
+        </div>
+        <div class="passo">
+          <span class="card-numero">02</span>
+          <h3>Operador marca</h3>
+          <p>Toca nas regiões do carro que o robô deve escanear.</p>
+        </div>
+        <div class="passo">
+          <span class="card-numero">03</span>
+          <h3>Robô escaneia</h3>
+          <p>Câmera no braço nas regiões marcadas e depois uma varredura geral.</p>
+        </div>
+        <div class="passo">
+          <span class="card-numero">04</span>
+          <h3>IA classifica</h3>
+          <p>Cada achado vira um tipo do catálogo, com código e gravidade.</p>
+        </div>
+        <div class="passo">
+          <span class="card-numero">05</span>
+          <h3>Checklist</h3>
+          <p>O operador confirma ou descarta cada item e envia ao líder, que recebe o relatório pronto no celular.</p>
+        </div>
+      </div>
+
+      <p class="frase-destaque">Sem digitar. <span>Só confirmar.</span></p>
+
+      <div class="card card-processo">
+        <span class="card-rotulo">Como chegamos à solução</span>
+        <h3>Do papel ao protótipo</h3>
+        <p>
+          Começamos com um Crazy 8 da equipe: 3 folhas e 24 ideias. As melhores viraram
+          esboços e, depois, as telas do protótipo.
+        </p>
+      </div>
+
+      <a href="solucao.html" class="btn-principal btn-secao">VER A SOLUÇÃO COMPLETA</a>
+    </section>
+
+    <!-- ===== BENEFÍCIOS ===== -->
+    <section id="beneficios" class="secao">
+      <h2 class="titulo-secao">BENEFÍCIOS E <span>GESTÃO</span></h2>
+
+      <div class="cards">
+        <div class="card">
+          <span class="card-rotulo">Para a gestão (web)</span>
+          <ul class="lista">
+            <li>Dashboard em tempo real e mapa de calor do carro</li>
+            <li>Mapa da planta: onde e com quem ocorreu</li>
+            <li>Alerta de recorrência no celular do líder</li>
+            <li>Relatório único que junta registros parecidos</li>
+            <li>IA sugere causas raízes pelo histórico</li>
+            <li>Taxonomia viva: sinônimos agrupados e aprovados</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card-rotulo">Benefícios</span>
+          <ul class="lista">
+            <li>Lançamentos padronizados</li>
+            <li>Classificação automática</li>
+            <li>Menos erros de preenchimento</li>
+            <li>Indicadores em tempo real</li>
+            <li>Rastreabilidade do defeito até a ação corretiva</li>
+            <li>Menos texto: tipos pré-definidos e checkbox</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card-rotulo">Protótipo e próximos passos</span>
+          <p>
+            O protótipo roda num tablet na estação. O braço pode ser simulado com uma
+            câmera num suporte. O dashboard roda na web.
+          </p>
+          <p>
+            <strong>Piloto</strong> em um setor (pintura) → <strong>expansão</strong> para a
+            fábrica → <strong>câmeras com IA</strong> detectando defeitos sozinhas.
+          </p>
+        </div>
+      </div>
+
+      <div class="riscos">
+        <span class="riscos-titulo">Riscos já pensados</span>
+        <span class="chip">Robô com área de segurança</span>
+        <span class="chip">Câmera calibrada para cada cor</span>
+        <span class="chip">Varredura dentro do tempo de ciclo</span>
+        <span class="chip">Falso alarme: operador descarta</span>
+        <span class="chip">Funciona sem internet</span>
+        <span class="chip">IA sugere, humano decide</span>
+      </div>
+
+      <a href="beneficios.html" class="btn-principal btn-secao">VER TODOS OS BENEFÍCIOS</a>
+    </section>
+
     <!-- ===== EQUIPE ===== -->
-    <section id="equipe" class="secao">
+    <section id="equipe" class="secao secao-escura">
       <h2 class="titulo-secao">NOSSA <span>EQUIPE</span></h2>
 
       <div class="equipe">
         <div class="membro">
-          <div class="avatar">N</div>
+          <div class="avatar">NN</div>
           <h3>Nicolas Neves</h3>
-          <p>Função no projeto</p>
         </div>
         <div class="membro">
-          <div class="avatar">A</div>
-          <h3>Integrante 2</h3>
-          <p>Função no projeto</p>
+          <div class="avatar">AL</div>
+          <h3>Arthur Lopes</h3>
         </div>
         <div class="membro">
-          <div class="avatar">B</div>
-          <h3>Integrante 3</h3>
-          <p>Função no projeto</p>
+          <div class="avatar">GM</div>
+          <h3>Gregory de Moura</h3>
         </div>
         <div class="membro">
-          <div class="avatar">C</div>
-          <h3>Integrante 4</h3>
-          <p>Função no projeto</p>
+          <div class="avatar">GA</div>
+          <h3>Guilherme Abreu</h3>
+        </div>
+        <div class="membro">
+          <div class="avatar">FS</div>
+          <h3>Flavio Silva</h3>
         </div>
       </div>
-    </section>
 
-    <!-- ===== CONTATO ===== -->
-    <section id="contato" class="secao secao-escura">
-      <h2 class="titulo-secao">FALE <span>CONOSCO</span></h2>
-      <p class="texto-secao">Escola / curso · Orientador(a): Nome do orientador · 2026</p>
-      <a href="#inicio" class="btn-principal">VOLTAR AO TOPO</a>
+      <a href="#inicio" class="btn-principal btn-topo">VOLTAR AO TOPO</a>
     </section>
   </main>
 
   <!-- ===== RODAPÉ ===== -->
   <footer class="rodape">
-    <p>&copy; 2026 Nome do Projeto — Trabalho de Conclusão de Curso</p>
+    <p>&copy; 2026 Q-Vision — Trabalho de Conclusão de Curso · Desafio Stellantis</p>
   </footer>
 
 </body>

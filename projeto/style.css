@@ -77,35 +77,6 @@ a {
   border-radius: 2px;
 }
 
-.busca {
-  display: flex;
-  align-items: center;
-  background: var(--branco);
-  border-radius: 4px;
-  overflow: hidden;
-  height: 30px;
-}
-
-.busca input {
-  border: none;
-  outline: none;
-  padding: 0 12px;
-  width: 200px;
-  font-family: inherit;
-  font-size: 0.8rem;
-  color: var(--preto);
-}
-
-.busca button {
-  border: none;
-  background: var(--laranja);
-  color: var(--branco);
-  width: 32px;
-  height: 100%;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
 .menu {
   display: flex;
   gap: 32px;
@@ -201,6 +172,33 @@ a {
   letter-spacing: 0.25em;
   margin-bottom: 20px;
   margin-right: -0.25em; /* compensa o espaçamento da última letra */
+}
+
+/* "VISION" em laranja, como na logo do pitch */
+.hero h1 span {
+  color: var(--laranja);
+  font-weight: 600;
+}
+
+.eyebrow {
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--laranja) !important;
+  margin-bottom: 12px !important;
+}
+
+.hero-slogan {
+  font-size: 1.25rem !important;
+  font-weight: 400 !important;
+  color: var(--branco) !important;
+  margin-bottom: 16px !important;
+}
+
+.hero-slogan span {
+  color: var(--laranja);
+  font-weight: 600;
 }
 
 .hero p {
@@ -310,14 +308,199 @@ a {
 .card p {
   color: var(--texto-suave);
   font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.card strong {
+  color: var(--branco);
+}
+
+.card-rotulo {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--laranja);
+  margin-bottom: 4px;
+}
+
+.rotulo-vermelho,
+.txt-vermelho {
+  color: #ff6b4a !important;
+}
+
+.rotulo-branco {
+  color: var(--branco);
+}
+
+.txt-laranja {
+  color: var(--laranja) !important;
+}
+
+.card-fluxo {
+  font-size: 0.8rem !important;
+  color: var(--laranja-claro) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 10px;
+}
+
+.lista {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.lista li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 8px;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.lista li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--laranja);
+}
+
+/* ----- Passos da solução ----- */
+.passos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+  counter-reset: passo;
+}
+
+.passo {
+  background: var(--preto);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 3px solid var(--laranja);
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: left;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.passo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(255, 122, 0, 0.15);
+}
+
+.passo h3 {
+  margin: 6px 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.passo p {
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+}
+
+.frase-destaque {
+  margin-top: 48px;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 600;
+}
+
+.frase-destaque span {
+  color: var(--laranja);
+}
+
+.card-processo {
+  max-width: 700px;
+  margin: 40px auto 0;
+  background: var(--preto);
+  text-align: center;
+}
+
+/* ----- Números (dados do pitch) ----- */
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 40px auto 24px;
+}
+
+.numero {
+  text-align: left;
+  padding: 28px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255, 122, 0, 0.18), rgba(255, 122, 0, 0.03));
+  border: 1px solid rgba(255, 122, 0, 0.35);
+}
+
+.numero-rotulo {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--laranja);
+}
+
+.numero strong {
+  display: block;
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 8px 0;
+}
+
+.numero p {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.numero small {
+  font-size: 0.7rem;
+  color: #8a8a8a;
+}
+
+/* ----- Riscos ----- */
+.riscos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+}
+
+.riscos-titulo {
+  width: 100%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  margin-bottom: 4px;
+}
+
+.chip {
+  font-size: 0.85rem;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 122, 0, 0.45);
+  background: rgba(255, 122, 0, 0.08);
 }
 
 /* ----- Equipe ----- */
 .equipe {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 32px;
-  max-width: 1000px;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
   margin: 40px auto 0;
 }
 
@@ -329,8 +512,9 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2.4rem;
+  font-size: 2rem;
   font-weight: 700;
+  letter-spacing: 1px;
   color: var(--preto);
   background: linear-gradient(135deg, var(--laranja-claro), var(--laranja-escuro));
   border: 3px solid var(--branco);
@@ -346,6 +530,14 @@ a {
   font-size: 0.85rem;
 }
 
+.btn-topo {
+  margin-top: 56px;
+}
+
+.logo-texto span {
+  color: var(--laranja);
+}
+
 /* =========================================
    RODAPÉ
    ========================================= */
@@ -358,14 +550,264 @@ a {
 }
 
 /* =========================================
-   CELULAR / TELAS PEQUENAS
+   MENU: página atual
    ========================================= */
-@media (max-width: 900px) {
-  .busca {
-    display: none;
-  }
+.menu a[aria-current="page"] {
+  color: var(--laranja);
 }
 
+.btn-contorno[aria-current="page"] {
+  background: var(--laranja);
+  border-color: var(--laranja);
+}
+
+/* =========================================
+   PÁGINA INICIAL: explore o projeto
+   ========================================= */
+.explorar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+.explorar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  padding: 28px 24px;
+  border-radius: 12px;
+  background: var(--preto);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.explorar-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--laranja);
+  box-shadow: 0 10px 30px rgba(255, 122, 0, 0.15);
+}
+
+.explorar-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.explorar-card p {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.explorar-link {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--laranja);
+}
+
+.btn-secao {
+  margin-top: 40px;
+}
+
+/* =========================================
+   PÁGINAS INTERNAS (demanda, solução, benefícios, pitch)
+   ========================================= */
+.pagina-topo {
+  position: relative;
+  overflow: hidden;
+  padding: 170px 6% 90px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(255, 122, 0, 0.5), transparent 55%),
+    radial-gradient(ellipse at 90% 100%, rgba(255, 162, 76, 0.25), transparent 50%),
+    linear-gradient(135deg, #1a0b00 0%, var(--preto) 60%, #120700 100%);
+}
+
+.pagina-topo-conteudo {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pagina-topo h1 {
+  font-size: clamp(1.9rem, 5vw, 3.4rem);
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.pagina-topo p {
+  color: var(--texto-suave);
+  font-weight: 300;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.pagina-topo .eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--laranja);
+  margin-bottom: 12px;
+}
+
+.conteudo {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+.bloco {
+  background: var(--cinza);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.bloco h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.bloco p {
+  color: var(--texto-suave);
+  margin-bottom: 14px;
+}
+
+.bloco p:last-child {
+  margin-bottom: 0;
+}
+
+.bloco strong {
+  color: var(--branco);
+}
+
+.bloco-destaque {
+  background: linear-gradient(135deg, rgba(255, 122, 0, 0.18), rgba(255, 122, 0, 0.03));
+  border-color: rgba(255, 122, 0, 0.35);
+}
+
+.bloco-destaque h2 {
+  color: var(--laranja);
+}
+
+.grade-blocos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.grade-blocos .bloco h2 {
+  font-size: 1.1rem;
+  margin: 6px 0 14px;
+}
+
+/* etapas numeradas (página da solução) */
+.etapas {
+  list-style: none;
+  counter-reset: etapa;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.etapas li {
+  counter-increment: etapa;
+  position: relative;
+  padding-left: 64px;
+  color: var(--texto-suave);
+}
+
+.etapas li::before {
+  content: counter(etapa, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--laranja);
+}
+
+.etapas strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* imagem com legenda */
+.figura {
+  margin-top: 24px;
+}
+
+.figura img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 122, 0, 0.3);
+}
+
+.figura figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #8a8a8a;
+}
+
+/* vídeo responsivo (pitch) */
+.video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 122, 0, 0.35);
+  background: var(--cinza);
+}
+
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.nota {
+  font-size: 0.8rem;
+  color: #8a8a8a;
+  text-align: center;
+}
+
+.navegacao-paginas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.navegacao-paginas .btn-contorno {
+  padding: 10px 22px;
+}
+
+/* =========================================
+   CELULAR / TELAS PEQUENAS
+   ========================================= */
+@media (max-width: 1000px) {
+  .menu {
+    gap: 20px;
+  }
+}
 @media (max-width: 700px) {
   .navbar {
     flex-wrap: wrap;
@@ -376,9 +818,31 @@ a {
   .menu {
     order: 3;
     width: 100%;
+    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 12px;
+    gap: 8px 12px;
     margin-left: 0;
+  }
+
+  .menu a {
+    font-size: 0.68rem;
+    letter-spacing: 1px;
+  }
+
+  .pagina-topo {
+    padding-top: 150px;
+  }
+
+  .bloco {
+    padding: 24px 20px;
+  }
+
+  .etapas li {
+    padding-left: 48px;
+  }
+
+  .grade-blocos {
+    grid-template-columns: 1fr;
   }
 
   .btn-contorno {

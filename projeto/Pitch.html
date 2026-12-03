@@ -1,45 +1,72 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo Pitch - Q-Systems</title>
-    <>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vídeo Pitch | Q-Vision</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+  <!-- ===== CABEÇALHO / MENU ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icone"></span>
+      <span class="logo-texto">Q-<span>VISION</span></span>
+    </a>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html">INÍCIO</a>
+      <a href="demanda.html">DEMANDA</a>
+      <a href="solucao.html">SOLUÇÃO</a>
+      <a href="beneficios.html">BENEFÍCIOS</a>
+      <a href="index.html#equipe">EQUIPE</a>
+    </nav>
+
+    <a href="Pitch.html" class="btn-contorno" aria-current="page">PITCH</a>
+  </header>
+
+  <main>
+    <!-- ===== TOPO DA PÁGINA ===== -->
+    <section class="pagina-topo">
+      <div class="brilho brilho-1"></div>
+      <div class="pagina-topo-conteudo">
+        <p class="eyebrow">Q-Vision</p>
         <h1>Vídeo Pitch do Projeto</h1>
-        <p></p>
-    </header>
+        <p>Assista à apresentação visual da nossa solução.</p>
+      </div>
+    </section>
 
-    <main>
-        <section id="video-pitch">
-            <h2>Assista à apresentação visual da nossa solução</h2>
-            
-            <!-- Substitua SEU_ID_DO_VIDEO pelo código final da URL do YouTube -->
-            <iframe 
-                width="560" 
-                height="315" 
-                src="https://www.youtube.com/embed/SEU_ID_DO_VIDEO" 
-                title="Vídeo Pitch do Projeto" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
-                allowfullscreen>
-            </iframe>
-        </section>
+    <section id="video-pitch" class="secao">
+      <div class="conteudo">
+        <div class="video">
+          <!-- Vídeo do YouTube: https://youtu.be/y6Ra3vjGVkc -->
+          <iframe
+            src="https://www.youtube.com/embed/y6Ra3vjGVkc"
+            title="Vídeo Pitch do Projeto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
 
+        <div class="navegacao-paginas">
+          <a href="beneficios.html" class="btn-contorno">← BENEFÍCIOS</a>
+          <a href="index.html" class="btn-principal">VOLTAR PARA O INÍCIO</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    </main>
-
-    <footer>
-        <nav>
-
-            <a href="index.html">Voltar para o início</a>
-            <!-- Adicione aqui os links para as outras páginas do projeto -->
-        </nav>
-    </footer>
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <p>&copy; 2026 Q-Vision — Trabalho de Conclusão de Curso · Desafio Stellantis</p>
+  </footer>
 
 </body>
 </html>

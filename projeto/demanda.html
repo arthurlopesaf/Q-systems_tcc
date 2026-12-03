@@ -1,61 +1,105 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Demanda - Automatização e Padronização</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demanda - Automatização e Padronização | Q-Vision</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+  <!-- ===== CABEÇALHO / MENU ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icone"></span>
+      <span class="logo-texto">Q-<span>VISION</span></span>
+    </a>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html">INÍCIO</a>
+      <a href="demanda.html" aria-current="page">DEMANDA</a>
+      <a href="solucao.html">SOLUÇÃO</a>
+      <a href="beneficios.html">BENEFÍCIOS</a>
+      <a href="index.html#equipe">EQUIPE</a>
+    </nav>
+
+    <a href="Pitch.html" class="btn-contorno">PITCH</a>
+  </header>
+
+  <main>
+    <!-- ===== TOPO DA PÁGINA ===== -->
+    <section class="pagina-topo">
+      <div class="brilho brilho-1"></div>
+      <div class="pagina-topo-conteudo">
+        <p class="eyebrow">Desafio Stellantis</p>
         <h1>Demanda</h1>
         <p>AUTOMATIZAÇÃO E PADRONIZAÇÃO DO REGISTRO DE ANOMALIAS DE QUALIDADE</p>
-    </header>
+      </div>
+    </section>
 
-    <main>
-        <section>
-            <h2>Descrição resumida</h2>
-            <p>
-                No Polo Automotivo Stellantis, anomalias identificadas nas inspeções de qualidade são frequentemente
-                registradas de forma manual e com descrições diferentes para um mesmo problema. Essa falta de
-                padronização compromete análises, indicadores e a identificação de causas raízes. Diante desse cenário,
-                quais soluções tecnológicas, como taxonomias inteligentes, validação em tempo real ou inteligência
-                artificial, podem padronizar os registros e ampliar a rastreabilidade das falhas?
-            </p>
+    <section class="secao">
+      <div class="conteudo">
+
+        <section class="bloco bloco-destaque">
+          <h2>Descrição resumida</h2>
+          <p>
+            No Polo Automotivo Stellantis, anomalias identificadas nas inspeções de qualidade são frequentemente
+            registradas de forma manual e com descrições diferentes para um mesmo problema. Essa falta de
+            padronização compromete análises, indicadores e a identificação de causas raízes. Diante desse cenário,
+            quais soluções tecnológicas, como taxonomias inteligentes, validação em tempo real ou inteligência
+            artificial, podem padronizar os registros e ampliar a rastreabilidade das falhas?
+          </p>
         </section>
 
-        <section>
-            <h2>Texto da demanda</h2>
-            <p>
-                A demanda identificada pela Stellantis está relacionada à forma como as anomalias e não conformidades
-                são registradas nos sistemas de qualidade da fábrica. Atualmente, esse processo depende fortemente do
-                preenchimento manual realizado por operadores, inspetores e profissionais da qualidade, que descrevem
-                as ocorrências de acordo com sua própria interpretação. Como consequência, um mesmo problema pode
-                ser registrado de diferentes maneiras, gerando inconsistências na base de dados e dificultando a
-                consolidação das informações. Além disso, erros de digitação, ausência de campos obrigatórios e
-                classificações inadequadas reduzem a confiabilidade dos registros e comprometem a qualidade dos
-                indicadores gerados.
-            </p>
-            <p>
-                Esse cenário impacta diretamente a capacidade da organização de identificar tendências, priorizar
-                problemas e atuar nas causas raízes das falhas. Quando uma mesma anomalia recebe nomenclaturas ou
-                classificações diferentes, os sistemas de gestão passam a interpretar essas ocorrências como eventos
-                distintos, dificultando análises estatísticas, estudos de recorrência e elaboração de planos de ação. Em um
-                ambiente de produção de grande volume, como o automotivo, essa falta de padronização pode mascarar
-                problemas relevantes, atrasar tomadas de decisão e reduzir a eficiência das ações corretivas
-                implementadas pelas áreas de Qualidade, Engenharia e Produção.
-            </p>
-            <p>
-                Diante desse contexto, existe uma oportunidade de transformação digital voltada para a automatização e
-                padronização do processo de registro das anomalias. A expectativa é desenvolver uma solução que auxilie
-                o usuário durante o lançamento das ocorrências, utilizando categorias pré-definidas, validações
-                automáticas, captura inteligente de dados e integração com sistemas produtivos. Além de aumentar a
-                qualidade e a rastreabilidade das informações, a solução deverá fornecer indicadores mais confiáveis e em
-                tempo real, apoiando a gestão da qualidade na identificação rápida de desvios, na redução de retrabalhos
-                e na melhoria contínua dos processos industriais.
-            </p>
+        <section class="bloco">
+          <h2>Texto da demanda</h2>
+          <p>
+            A demanda identificada pela Stellantis está relacionada à forma como as anomalias e não conformidades
+            são registradas nos sistemas de qualidade da fábrica. Atualmente, esse processo depende fortemente do
+            preenchimento manual realizado por operadores, inspetores e profissionais da qualidade, que descrevem
+            as ocorrências de acordo com sua própria interpretação. Como consequência, um mesmo problema pode
+            ser registrado de diferentes maneiras, gerando inconsistências na base de dados e dificultando a
+            consolidação das informações. Além disso, erros de digitação, ausência de campos obrigatórios e
+            classificações inadequadas reduzem a confiabilidade dos registros e comprometem a qualidade dos
+            indicadores gerados.
+          </p>
+          <p>
+            Esse cenário impacta diretamente a capacidade da organização de identificar tendências, priorizar
+            problemas e atuar nas causas raízes das falhas. Quando uma mesma anomalia recebe nomenclaturas ou
+            classificações diferentes, os sistemas de gestão passam a interpretar essas ocorrências como eventos
+            distintos, dificultando análises estatísticas, estudos de recorrência e elaboração de planos de ação. Em um
+            ambiente de produção de grande volume, como o automotivo, essa falta de padronização pode mascarar
+            problemas relevantes, atrasar tomadas de decisão e reduzir a eficiência das ações corretivas
+            implementadas pelas áreas de Qualidade, Engenharia e Produção.
+          </p>
+          <p>
+            Diante desse contexto, existe uma oportunidade de transformação digital voltada para a automatização e
+            padronização do processo de registro das anomalias. A expectativa é desenvolver uma solução que auxilie
+            o usuário durante o lançamento das ocorrências, utilizando categorias pré-definidas, validações
+            automáticas, captura inteligente de dados e integração com sistemas produtivos. Além de aumentar a
+            qualidade e a rastreabilidade das informações, a solução deverá fornecer indicadores mais confiáveis e em
+            tempo real, apoiando a gestão da qualidade na identificação rápida de desvios, na redução de retrabalhos
+            e na melhoria contínua dos processos industriais.
+          </p>
         </section>
-    </main>
+
+        <div class="navegacao-paginas">
+          <a href="index.html" class="btn-contorno">← INÍCIO</a>
+          <a href="solucao.html" class="btn-principal">VER A SOLUÇÃO →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <p>&copy; 2026 Q-Vision — Trabalho de Conclusão de Curso · Desafio Stellantis</p>
+  </footer>
 
 </body>
 </html>
