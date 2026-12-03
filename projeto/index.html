@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nome do Projeto | TCC</title>
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO / MENU ===== -->
+  <header class="navbar">
+    <a href="#inicio" class="logo">
+      <span class="logo-icone"></span>
+      <span class="logo-texto">NOME DO PROJETO</span>
+    </a>
+
+    <form class="busca" action="#" onsubmit="return false;">
+      <input type="text" placeholder="Pesquisar...">
+      <button type="submit" aria-label="Pesquisar">&#9906;</button>
+    </form>
+
+    <nav class="menu">
+      <a href="#sobre">SOBRE</a>
+      <a href="#objetivos">OBJETIVOS</a>
+      <a href="#equipe">EQUIPE</a>
+      <a href="#contato">CONTATO</a>
+    </nav>
+
+    <a href="#contato" class="btn-contorno">ENTRAR</a>
+  </header>
+
+  <main>
+    <!-- ===== HERO (tela inicial) ===== -->
+    <section id="inicio" class="hero">
+      <div class="brilho brilho-1"></div>
+      <div class="brilho brilho-2"></div>
+
+      <div class="hero-conteudo">
+        <h1>BEM-VINDO</h1>
+        <p>
+          Descreva aqui, em uma ou duas frases, o que é o projeto do TCC,
+          qual problema ele resolve e para quem ele foi pensado.
+        </p>
+        <a href="#sobre" class="btn-principal">SAIBA MAIS</a>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="secao">
+      <h2 class="titulo-secao">SOBRE O <span>PROJETO</span></h2>
+      <p class="texto-secao">
+        Aqui vai a apresentação do Trabalho de Conclusão de Curso: o contexto,
+        a motivação da equipe e a solução proposta. Troque este texto pelo
+        resumo do TCC.
+      </p>
+    </section>
+
+    <!-- ===== OBJETIVOS ===== -->
+    <section id="objetivos" class="secao secao-escura">
+      <h2 class="titulo-secao">NOSSOS <span>OBJETIVOS</span></h2>
+
+      <div class="cards">
+        <div class="card">
+          <span class="card-numero">01</span>
+          <h3>Objetivo 1</h3>
+          <p>Descreva o primeiro objetivo específico do projeto.</p>
+        </div>
+        <div class="card">
+          <span class="card-numero">02</span>
+          <h3>Objetivo 2</h3>
+          <p>Descreva o segundo objetivo específico do projeto.</p>
+        </div>
+        <div class="card">
+          <span class="card-numero">03</span>
+          <h3>Objetivo 3</h3>
+          <p>Descreva o terceiro objetivo específico do projeto.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EQUIPE ===== -->
+    <section id="equipe" class="secao">
+      <h2 class="titulo-secao">NOSSA <span>EQUIPE</span></h2>
+
+      <div class="equipe">
+        <div class="membro">
+          <div class="avatar">N</div>
+          <h3>Nicolas Neves</h3>
+          <p>Função no projeto</p>
+        </div>
+        <div class="membro">
+          <div class="avatar">A</div>
+          <h3>Integrante 2</h3>
+          <p>Função no projeto</p>
+        </div>
+        <div class="membro">
+          <div class="avatar">B</div>
+          <h3>Integrante 3</h3>
+          <p>Função no projeto</p>
+        </div>
+        <div class="membro">
+          <div class="avatar">C</div>
+          <h3>Integrante 4</h3>
+          <p>Função no projeto</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="secao secao-escura">
+      <h2 class="titulo-secao">FALE <span>CONOSCO</span></h2>
+      <p class="texto-secao">Escola / curso · Orientador(a): Nome do orientador · 2026</p>
+      <a href="#inicio" class="btn-principal">VOLTAR AO TOPO</a>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <p>&copy; 2026 Nome do Projeto — Trabalho de Conclusão de Curso</p>
+  </footer>
+
+</body>
+</html>

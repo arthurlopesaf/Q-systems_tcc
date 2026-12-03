@@ -1,0 +1,387 @@
+/* =========================================
+   CORES DO PROJETO: laranja, branco e preto
+   ========================================= */
+:root {
+  --laranja: #ff7a00;
+  --laranja-claro: #ffa24c;
+  --laranja-escuro: #c25400;
+  --preto: #0a0a0a;
+  --preto-2: #141414;
+  --cinza: #1f1f1f;
+  --branco: #ffffff;
+  --texto-suave: #bdbdbd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", Arial, sans-serif;
+  background: var(--preto);
+  color: var(--branco);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================
+   MENU
+   ========================================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 18px 6%;
+  background: rgba(10, 10, 10, 0.55);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+.logo-icone {
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--branco);
+  border-radius: 5px;
+  position: relative;
+}
+
+.logo-icone::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  background: var(--laranja);
+  border-radius: 2px;
+}
+
+.busca {
+  display: flex;
+  align-items: center;
+  background: var(--branco);
+  border-radius: 4px;
+  overflow: hidden;
+  height: 30px;
+}
+
+.busca input {
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  width: 200px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  color: var(--preto);
+}
+
+.busca button {
+  border: none;
+  background: var(--laranja);
+  color: var(--branco);
+  width: 32px;
+  height: 100%;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.menu a {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--texto-suave);
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: var(--laranja);
+}
+
+.btn-contorno {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  padding: 6px 16px;
+  border: 1px solid var(--branco);
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn-contorno:hover {
+  background: var(--laranja);
+  border-color: var(--laranja);
+}
+
+/* =========================================
+   HERO (tela de boas-vindas)
+   ========================================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 6% 80px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(255, 122, 0, 0.55), transparent 55%),
+    radial-gradient(ellipse at 85% 85%, rgba(255, 162, 76, 0.35), transparent 50%),
+    linear-gradient(135deg, #1a0b00 0%, var(--preto) 55%, #120700 100%);
+}
+
+/* manchas de luz que se movem devagar */
+.brilho {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.brilho-1 {
+  width: 420px;
+  height: 420px;
+  background: var(--laranja);
+  top: -120px;
+  left: -100px;
+  animation: flutuar 12s ease-in-out infinite alternate;
+}
+
+.brilho-2 {
+  width: 520px;
+  height: 320px;
+  background: var(--laranja-escuro);
+  bottom: -140px;
+  right: -80px;
+  animation: flutuar 15s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes flutuar {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(80px, 60px) scale(1.15); }
+}
+
+.hero-conteudo {
+  position: relative;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 7vw, 5rem);
+  white-space: nowrap;
+  font-weight: 200;
+  letter-spacing: 0.25em;
+  margin-bottom: 20px;
+  margin-right: -0.25em; /* compensa o espaçamento da última letra */
+}
+
+.hero p {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--texto-suave);
+  margin-bottom: 32px;
+}
+
+.btn-principal {
+  display: inline-block;
+  padding: 10px 30px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--preto);
+  background: var(--branco);
+  border-radius: 999px;
+  transition: background 0.25s, color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+.btn-principal:hover {
+  background: var(--laranja);
+  color: var(--branco);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 122, 0, 0.4);
+}
+
+/* =========================================
+   SEÇÕES
+   ========================================= */
+.secao {
+  padding: 100px 6%;
+  text-align: center;
+}
+
+.secao-escura {
+  background: var(--preto-2);
+}
+
+.titulo-secao {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  margin-bottom: 24px;
+}
+
+.titulo-secao span {
+  color: var(--laranja);
+  font-weight: 600;
+}
+
+.titulo-secao::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin: 16px auto 0;
+  background: var(--laranja);
+  border-radius: 2px;
+}
+
+.texto-secao {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  color: var(--texto-suave);
+  font-weight: 300;
+}
+
+/* ----- Cards de objetivos ----- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+}
+
+.card {
+  background: var(--cinza);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: left;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--laranja);
+}
+
+.card-numero {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--laranja);
+}
+
+.card h3 {
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+.card p {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+/* ----- Equipe ----- */
+.equipe {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 32px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--preto);
+  background: linear-gradient(135deg, var(--laranja-claro), var(--laranja-escuro));
+  border: 3px solid var(--branco);
+}
+
+.membro h3 {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.membro p {
+  color: var(--laranja);
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+.rodape {
+  padding: 24px 6%;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+  border-top: 1px solid rgba(255, 122, 0, 0.3);
+}
+
+/* =========================================
+   CELULAR / TELAS PEQUENAS
+   ========================================= */
+@media (max-width: 900px) {
+  .busca {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 5%;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    margin-left: 0;
+  }
+
+  .btn-contorno {
+    margin-left: auto;
+  }
+}
